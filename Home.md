@@ -1,4 +1,6 @@
-## Crater Dog Technologies™ Java Primitive Types
+# Crater Dog Technologies™
+
+## Java Primitive Types
 This project contains a set of Java primitive type classes. Each class follows the same immutability conventions that the native Java primitive types support. They also provide a default implementation of the canonical Object class methods.
 
 ## Angle Primitive Type
