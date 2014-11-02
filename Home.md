@@ -9,7 +9,8 @@ This project contains a set of Java primitive type classes. Each class follows t
  * [Example Code](#example-code)
 
 ## Release Notes
- * [Release 3.1 (November 2014)](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes#release-31-november-2014)
+ * [Release 3.2 (November 2014)](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes#release-32-november-2014)
+ * [Release 3.1 (October 2014)](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes#release-31-october-2014)
  * [earlier releases...](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes)
 
 ## Angle Primitive Type
