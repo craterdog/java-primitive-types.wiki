@@ -1,6 +1,17 @@
 # Java Primitive Types
 This project contains a set of Java primitive type classes. Each class follows the same immutability conventions that the native Java primitive types support. They also provide a default implementation of the canonical Object class methods.
 
+## Table of Contents
+ * [Release Notes](#release-notes)
+ * [Angle Primitive Type](#angle-primitive-type)
+ * [Probability Primitive Type](#probability-primitive-type)
+ * [Tag Primitive Type](#tag-primitive-type)
+ * [Example Code](#example-code)
+
+## Release Notes
+ * [Release 3.1 (November 2014)](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes#release-31-november-2014)
+ * [earlier releases...](https://github.com/craterdog/java-primitive-types/wiki/Release-Notes)
+
 ## Angle Primitive Type
 The `Angle` class provides some static methods that implement functions involving
 angles. The following functions are supported:
