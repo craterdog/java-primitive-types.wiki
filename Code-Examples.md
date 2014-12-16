@@ -1,3 +1,12 @@
+This page provides simple coding examples for each of the collection classes:
+ * [Angles](#angles)
+ * [BinaryStrings](#binarystrings)
+ * [Probabilities](#probabilities)
+ * [Tags](#tags)
+ * [TextStrings](#textstrings)
+
+The generated output for each example is also shown.
+
 ### Angle
 The following example code demonstrates some of the ways the `Angle` primitive class can be used:
 
