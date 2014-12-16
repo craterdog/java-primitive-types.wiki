@@ -7,7 +7,7 @@ This page provides simple coding examples for each of the collection classes:
 
 The generated output for each example is also shown.
 
-### Angle
+### Angles
 The following example code demonstrates some of the ways the `Angle` primitive class can be used:
 
 ```java
@@ -50,7 +50,7 @@ It will print the following output:
     The tangent of pi/2 is: Infinity
     The arctangent of 1.0 is: 0.7853981633974483
 
-### Probability
+### Probabilities
 And this example code demonstrates some of the ways that the `Probability` primitive class can be used:
 
 ```java
@@ -92,7 +92,7 @@ It will print the following output:
     The exclusive union (xor) of oneHalf and oneHalf is: 0.5
     The results of a random coin toss are: true
 
-### Tag
+### Tags
 And finally, this code example demonstrates the ways that different size tags can be formatted:
 
 ```java
