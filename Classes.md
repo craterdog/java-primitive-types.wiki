@@ -56,3 +56,21 @@ In addition to the canonical `java.lang.Object` methods, this class implements t
 
 It also implements the following (static) function:
  * `int calculateStringSize(int tagSize)`
+
+### `TextString`
+This primitive class enhances the behavior of the `java.lang.String` class by adding the ability for its characters to be iterated over within the standard Java `for each` loops. In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.String` class, this class implements the following additional methods that are defined in the `craterdog.core.Sequential<Character>` interface:
+ * `boolean isEmpty()`
+ * `int getNumberOfElements()`
+ * `Character[] toArray()`
+ * `Iterator<Character> iterator()`
+
+### `BinaryString`
+This primitive class encapsulates the behavior of a byte array by adding the ability for its bytes to be iterated over within the standard Java `for each` loops. It also allows the binary data that is encapsulated to be formatted into strings of various numeric bases (2, 16, 32, 64). In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.Object` class, this class implements the following additional methods that are defined in the `craterdog.core.Composite` and `craterdog.core.Sequential<Byte>` interfaces and in the class itself:
+ * `String toString(int base)`
+ * `String toString(String indentation)`
+ * `String toString(String indentation, int base)`
+ * `byte[] toBytes()`
+ * `boolean isEmpty()`
+ * `int getNumberOfElements()`
+ * `Byte[] toArray()`
+ * `Iterator<Byte> iterator()`
