@@ -1,14 +1,11 @@
 ![Java Primitive Types](https://github.com/craterdog/java-primitive-types/blob/master/docs/images/CavePainting.jpg)
 
 ### Java Primitive Types
-This project contains a set of additional Java primitive type classes. Each class follows the same immutability
-conventions that the native Java primitive types support. They also provide a default implementation
-of the canonical `Object` class methods. The following new primitive types are supported:
- * `Angle`
- * `Probability`
- * `Tag`
- * `BinaryString`
- * `TextString`
+This project contains a set of additional Java primitive type classes. Each class follows the same immutability conventions that the native Java primitive types support. They also provide a default implementation of the canonical `Object` class methods. The following new primitive types are supported:
+ * radian based angles in the range of (-pi..pi]
+ * mathematical probabilities in the range of [0.0..1.0)
+ * a globally unique tagging mechanism
+ * iterable binary and text based string support
 
 To begin using the _Crater Dog Technologies™_ Java Primitive Types, follow the links displayed in the sidebar to the right.
 
