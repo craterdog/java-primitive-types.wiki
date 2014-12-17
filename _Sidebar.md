@@ -10,7 +10,7 @@
 
  * [Classes](https://github.com/craterdog/java-primitive-types/wiki/classes)
    * [`Angle`](https://github.com/craterdog/java-primitive-types/wiki/classes#angle)
-   * [`BinaryString`](https://github.com/craterdog/java-primitive-types/wiki/classes#binarystring)
    * [`Probability`](https://github.com/craterdog/java-primitive-types/wiki/classes#probability)
    * [`Tag`](https://github.com/craterdog/java-primitive-types/wiki/classes#tag)
    * [`TextString`](https://github.com/craterdog/java-primitive-types/wiki/classes#textstring)
+   * [`BinaryString`](https://github.com/craterdog/java-primitive-types/wiki/classes#binarystring)
