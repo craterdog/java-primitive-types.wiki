@@ -4,7 +4,7 @@ Each primitive class in this project implements the canonical methods defined by
  * `boolean equals(Object object)`
  * `int compareTo(T object)`
 
-### `Angle`
+#### `Angle`
 This primitive class encapsulates the mathematical concept of an angle in radians. All angles are normalized to the range (-pi..pi] to be consistent with convention. In addition to the canonical `java.lang.Object` methods, this class implements the following (static) functions that operate on angles:
  * `Angle invert(Angle angle)`
  * `Angle negate(Angle angle)`
@@ -20,7 +20,7 @@ This primitive class encapsulates the mathematical concept of an angle in radian
  * `Angle arctangent(double ratio)`
  * `Angle arctangent(double x, double y)`
 
-### `Probability`
+#### `Probability`
 This primitive class encapsulates the mathematical concept of a probability. All probabilities lie in the range [0.0..1.0]. In addition to the canonical `java.lang.Object` methods, this class implements the following additional methods:
  * `boolean toBoolean()`
  * `double toDouble()`
@@ -33,7 +33,7 @@ This class also implements the following (static) functions that operate on prob
  * `Probability or(Probability value1, Probability value2)`
  * `Probability xor(Probability value1, Probability value2)`
 
-### `Tag`
+#### `Tag`
 This primitive class encapsulates an arbitrary number of random bytes in a way that can be used as a unique identifier within a certain size space of "things". The tags are formatted in a way that makes them easy to view.  The following shows some examples of various length tags:
 
     Tag size 0 bytes:
@@ -57,14 +57,14 @@ In addition to the canonical `java.lang.Object` methods, this class implements t
 It also implements the following (static) function:
  * `int calculateStringSize(int tagSize)`
 
-### `TextString`
+#### `TextString`
 This primitive class enhances the behavior of the `java.lang.String` class by adding the ability for its characters to be iterated over within the standard Java `for each` loops. In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.String` class, this class implements the following additional methods that are defined in the `craterdog.core.Sequential<Character>` interface:
  * `boolean isEmpty()`
  * `int getNumberOfElements()`
  * `Character[] toArray()`
  * `Iterator<Character> iterator()`
 
-### `BinaryString`
+#### `BinaryString`
 This primitive class encapsulates the behavior of a byte array by adding the ability for its bytes to be iterated over within the standard Java `for each` loops. It also allows the binary data that is encapsulated to be formatted into strings of various numeric bases (2, 16, 32, 64). In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.Object` class, this class implements the following additional methods that are defined in the `craterdog.core.Composite` and `craterdog.core.Sequential<Byte>` interfaces and in the class itself:
  * `String toString(int base)`
  * `String toString(String indentation)`
