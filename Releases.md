@@ -1,3 +1,17 @@
+### Release 3.4 (January 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.4%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.4/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-primitive-types/issues?q=milestone%3A%22January+2015%22)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * The deprecated `BinaryString::toArray(Byte[] array)` was removed.
+ * The deprecated `TextString::toArray(Character[] array)` was removed.
+ * The `pom.xml` file was updated to use the latest (3.9) release of the parent poms. This updates all inherited dependencies to their latest (or nearly latest) versions.
+ * Cleaned up the unit test output by changing the sfl4j binding to sfl4j-simple.
+
 ### Release 3.3 (December 2014)
 
 #### Quick Links
