@@ -1,3 +1,14 @@
+### Release 3.5 (June 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.5%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.5/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-primitive-types/issues?q=milestone%3A%22June+2015%22)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * Added a constructor that takes a string argument to the `Angle`, `BinaryString`, and `Probability` classes so that they are easier to use as JSON attributes.
+
 ### Release 3.4 (January 2015)
 
 #### Quick Links
