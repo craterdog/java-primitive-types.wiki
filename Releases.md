@@ -1,3 +1,14 @@
+### Release 3.6 (August 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.6%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.6/index.html)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * Updated dependency on java-core-interfaces to 3.3.
+ * Updated dependency on java-general-utilities to 3.7.
+
 ### Release 3.5 (June 2015)
 
 #### Quick Links
