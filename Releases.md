@@ -1,3 +1,15 @@
+### Release 3.7 (September 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.7%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.7/index.html)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * Updated dependency on java-core-interfaces to 3.5.
+ * Refactored the primitive classes to extend the new Primitive class from the java-core-interfaces project.
+ * Changed a couple function names to match noun-phrase style for consistency.
+
 ### Release 3.6 (August 2015)
 
 #### Quick Links
