@@ -1,3 +1,7 @@
+The _Java Primitive Types_ is a group of immutable primitive object types (classes) that provide useful abstractions. For a more detailed view of the model below, click [here](https://raw.githubusercontent.com/craterdog/java-primitive-types/master/docs/images/Classes.png).
+
+![Java Primitive Types](https://github.com/craterdog/java-primitive-types/blob/master/docs/images/ClassesOverview.png)
+
 Each primitive class in this project extends the `Primitive` class which implements the canonical methods defined by the `java.lang.Object` class:
  * `String toString()`
  * `int hashCode()`
