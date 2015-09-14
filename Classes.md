@@ -1,4 +1,4 @@
-Each primitive class in this project implements the canonical methods defined by the `java.lang.Object` class:
+Each primitive class in this project extends the `Primitive` class which implements the canonical methods defined by the `java.lang.Object` class:
  * `String toString()`
  * `int hashCode()`
  * `boolean equals(Object object)`
@@ -6,8 +6,8 @@ Each primitive class in this project implements the canonical methods defined by
 
 #### `Angle`
 This primitive class encapsulates the mathematical concept of an angle in radians. All angles are normalized to the range (-pi..pi] to be consistent with convention. In addition to the canonical `java.lang.Object` methods, this class implements the following (static) functions that operate on angles:
- * `Angle invert(Angle angle)`
- * `Angle negate(Angle angle)`
+ * `Angle inverse(Angle angle)`
+ * `Angle negative(Angle angle)`
  * `Angle sum(Angle angle1, Angle angle2)`
  * `Angle difference(Angle angle1, Angle angle2)`
  * `Angle product(Angle angle, double multiplier)`
@@ -55,22 +55,22 @@ In addition to the canonical `java.lang.Object` methods, this class implements t
  * `byte[] toBytes()`
 
 It also implements the following (static) function:
- * `int calculateStringSize(int tagSize)`
+ * `int stringSize(int tagSize)`
 
 #### `TextString`
 This primitive class enhances the behavior of the `java.lang.String` class by adding the ability for its characters to be iterated over within the standard Java `for each` loops. In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.String` class, this class implements the following additional methods that are defined in the `craterdog.core.Sequential<Character>` interface:
+ * `Iterator<Character> getIterator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `Character[] toArray()`
- * `Iterator<Character> iterator()`
 
 #### `BinaryString`
 This primitive class encapsulates the behavior of a byte array by adding the ability for its bytes to be iterated over within the standard Java `for each` loops. It also allows the binary data that is encapsulated to be formatted into strings of various numeric bases (2, 16, 32, 64). In addition to the canonical `java.lang.Object` methods and the methods defined by the `java.lang.Object` class, this class implements the following additional methods that are defined in the `craterdog.core.Composite` and `craterdog.core.Sequential<Byte>` interfaces and in the class itself:
+ * `Iterator<Byte> getIterator()`
  * `String toString(int base)`
  * `String toString(String indentation)`
  * `String toString(String indentation, int base)`
  * `byte[] toBytes()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `Byte[] toArray()`
- * `Iterator<Byte> iterator()`
