@@ -1,3 +1,13 @@
+### Release 3.8 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.8%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.8/index.html)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * Updated parent pom dependencies to version 3.17.
+
 ### Release 3.7 (September 2015)
 
 #### Quick Links
