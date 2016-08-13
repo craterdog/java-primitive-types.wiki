@@ -1,3 +1,13 @@
+### Release 3.9 (August 2016)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.9%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-primitive-types/3.9/index.html)
+
+#### Summary of Changes
+The following changes were done to this project:
+ * Moved the `Primitive` abstract class from the _java-core-interfaces_ project to this project where it makes more sense.
+
 ### Release 3.8 (November 2015)
 
 #### Quick Links
