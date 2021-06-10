@@ -2,7 +2,7 @@
 
  * [Getting Started](https://github.com/craterdog/java-primitive-types/wiki/getting-started)
    * [Maven Dependencies](https://github.com/craterdog/java-primitive-types/wiki/getting-started#maven-dependencies)
-   * [Java Docs](http://craterdog.github.io/java-primitive-types/latest/index.html)
+   * [Java Docs](https://craterdog.github.io/java-primitive-types/latest/index.html)
    * [Code Examples](https://github.com/craterdog/java-primitive-types/wiki/code-examples)
    * [FAQs](https://github.com/craterdog/java-primitive-types/wiki/frequently-asked-questions)
    * [Release Notes](https://github.com/craterdog/java-primitive-types/wiki/releases)
