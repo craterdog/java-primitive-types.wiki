@@ -1,7 +1,18 @@
+### Release 3.12 (June 2021)
+
+#### Quick Links
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.12)
+ * [Java Docs](https://craterdog.github.io/java-primitive-types/3.12/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated all dependencies to the latest stable versions.
+ * No changes to the API or functionality of the package.
+
 ### Release 3.9 (August 2016)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.9%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.9)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.9/index.html)
 
 #### Summary of Changes
@@ -11,7 +22,7 @@ The following changes were done to this project:
 ### Release 3.8 (November 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.8%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.8)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.8/index.html)
 
 #### Summary of Changes
@@ -21,7 +32,7 @@ The following changes were done to this project:
 ### Release 3.7 (September 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.7%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.7)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.7/index.html)
 
 #### Summary of Changes
@@ -33,7 +44,7 @@ The following changes were done to this project:
 ### Release 3.6 (August 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.6%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.6)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.6/index.html)
 
 #### Summary of Changes
@@ -44,7 +55,7 @@ The following changes were done to this project:
 ### Release 3.5 (June 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.5%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.5)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.5/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-primitive-types/issues?q=milestone%3A%22June+2015%22)
 
@@ -55,7 +66,7 @@ The following changes were done to this project:
 ### Release 3.4 (January 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.4%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.4)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.4/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-primitive-types/issues?q=milestone%3A%22January+2015%22)
 
@@ -69,7 +80,7 @@ The following changes were done to this project:
 ### Release 3.3 (December 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.3%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.3)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.3/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-primitive-types/issues?q=milestone%3A%22December+2014%22)
 
@@ -81,7 +92,7 @@ The following two new primitive classes were added to this project:
 ### Release 3.1 (October 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-primitive-types%7C3.1%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-primitive-types~3.1)
  * [Java Docs](https://craterdog.github.io/java-primitive-types/3.1/index.html)
 
 #### Summary of Changes
